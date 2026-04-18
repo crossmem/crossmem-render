@@ -1,0 +1,27 @@
+{
+  "name": "crossmem-render",
+  "version": "1.0.0",
+  "description": "Demo video renderer: webm + action log → polished MP4 with spring-physics zoom, cursor overlay, click ripple",
+  "scripts": {
+    "preview": "npx remotion studio src/index.ts",
+    "render": "npx tsx src/render.ts",
+    "build": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "yiidtw",
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.448",
+    "@remotion/cli": "^4.0.448",
+    "@remotion/renderer": "^4.0.448",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "^4.0.448"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
